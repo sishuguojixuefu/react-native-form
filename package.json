@@ -60,7 +60,7 @@
     "dayjs": "latest",
     "kind-of": "latest",
     "lodash.omit": "latest",
-    "mathjs": "5.10.3",
+    "mathjs": "15.2.0",
     "nzh": "latest",
     "rc-form": "latest",
     "react-native-ratings": "latest",
